@@ -11,7 +11,9 @@ Course datasets and practical assignments for learning data analysis with Pandas
 
 ## The practice scenario
 
-You are a junior data analyst reviewing international shipments for a fictional logistics company. The file contains 200 rows, including repeated records, and 13 columns. It is an original synthetic dataset designed to simulate operational data; it is not actual company data. The reporting period is January–June 2026.
+You are a junior data scientist working with a fictional international logistics company. Your task is to explore, clean, manipulate and analyse shipment records to uncover meaningful insights and support business decision-making.
+
+The dataset contains 200 records, including repeated records, and 13 columns, covering international shipment operations from January to June 2026. It is an original synthetic dataset designed to simulate realistic business operations and common data quality challenges.
 
 ## Data dictionary
 
