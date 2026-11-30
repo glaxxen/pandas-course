@@ -1,0 +1,11 @@
+Destination,Package,Distance (KM),Travellers,Price
+London,Standard,18460,2,"$1,450.00"
+Paris,Economy,8760,2,$980.00
+London,Premium,3250,1,"$1,250.00"
+Tokyo,Premium,22480,4,"$3,200.00"
+Dubai,Economy,13740,2,$850.00
+London,Economy,9620,2,$950.00
+Paris,Standard,15800,2,"$1,750.00"
+Paris,Premium,5240,2,"$2,450.00"
+London,Standard,20650,2,"$1,150.00"
+Dubai,Standard,11580,2,"$1,950.00"
