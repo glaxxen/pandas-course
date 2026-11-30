@@ -1,0 +1,201 @@
+Shipment ID,Origin,Destination,Category,Service,Weight (g),Parcels,Shipping Cost,Shipping Date,Delivery Date,Status,Customer Rating,Payment Method
+SHP-1076,United Kingdom,Germany,Documents,Standard,5890,4,$185.58,2026-04-22,2026-04-27,Delivered,4.2,Bank Transfer
+SHP-1019,Germany,Kenya,Clothing,Standard,28250,8,$523.86,2026-02-08,2026-02-16,Delivered,4.8,Credit Card
+SHP-1047,Australia,Kenya,Electronics,Standard,10870,1,$294.90,2026-03-03,2026-03-14,Delivered,3.2,Bank Transfer
+SHP-1071,United Kingdom,Canada,Sports Equipment,Economy,27740,4,$362.21,2026-03-11,2026-03-28,Delivered,4.5,Bank Transfer
+SHP-1106,Singapore,United Arab Emirates,Documents,Standard,24820,3,$488.40,2026-01-05,2026-01-11,Delivered,3.3,Bank Transfer
+SHP-1181,Canada,Brazil,Sports Equipment,Express,71930,6,"$2,255.34",2026-01-10,2026-01-12,Delivered,2.7,Digital Wallet
+SHP-1074,Canada,United Arab Emirates,Documents,Standard,26980,3,$519.61,2026-05-31,2026-06-07,Delivered,4.6,Credit Card
+SHP-1148,Singapore,United States,Sports Equipment,Express,32080,3,"$1,040.63",2026-06-12,2026-06-18,Delivered,3.8,Digital Wallet
+SHP-1018,United Arab Emirates,Japan,Clothing,Standard,21190,3,$462.68,2026-03-18,2026-03-25,Delivered,4.9,Digital Wallet
+SHP-1052,Germany,Singapore,Clothing,Economy,65300,8,$702.44,2026-05-06,2026-05-22,Delivered,4.9,Bank Transfer
+SHP-1127,Singapore,United States,Books,Economy,49080,6,$565.09,2026-03-17,2026-03-25,Delivered,4.4,Bank Transfer
+SHP-1075,Germany,United States,Sports Equipment,Economy,27280,5,$322.95,2026-03-01,,Returned,,Digital Wallet
+SHP-1005,United States,United Kingdom,Clothing,Economy,21000,2,$255.61,2026-03-01,2026-03-21,Delivered,3.9,Bank Transfer
+SHP-1097,Canada,United Arab Emirates,Clothing,Economy,5980,2,$106.11,2026-03-09,2026-03-27,Delivered,4.9,Credit Card
+SHP-1026,Singapore, United Kingdom ,Books,Express,12340,1,$479.59,2026-05-11,2026-05-14,Delivered,3.5,Bank Transfer
+SHP-1077,Japan,Germany,Documents,Standard,48240,8,"$1,053.84",2026-05-22,2026-05-29,Delivered,,Digital Wallet
+SHP-1186,United Arab Emirates,United Kingdom,Documents,Standard,9120,1,,2026-03-13,,Returned,,Credit Card
+SHP-1069,Canada,Japan,Documents,Standard,69710,5,"$1,292.15",2026-06-18,,In Transit,,Bank Transfer
+SHP-1046,Brazil,Singapore,Books,Economy,5580,2,$156.71,2026-06-29,,In Transit,,Bank Transfer
+SHP-1123,Canada,Australia,Documents,Express,65840,5,"$2,058.32",2026-04-30,2026-05-04,Delivered,4.1,Digital Wallet
+SHP-1136,Singapore,Brazil,Clothing,Express,10960,7,$407.03,2026-02-15,2026-02-19,Delivered,3.6,Credit Card
+SHP-1060,Kenya,United Kingdom,Electronics,Express,3860,3,$223.07,2026-03-11,2026-03-13,Delivered,4.0,Bank Transfer
+SHP-1040,Kenya,Germany,Books,Economy,18620,6,$269.82,2026-02-23,2026-03-08,Delivered,2.7,Bank Transfer
+SHP-1010,Singapore,Germany,Books,Economy,41610,3,$462.75,2026-01-05,2026-01-12,Delivered,4.1,Bank Transfer
+SHP-1090,Japan,Kenya,Electronics,Standard,65570,7,"$1,393.90",2026-01-22,2026-02-02,Delivered,3.7,Credit Card
+SHP-1115,Australia,Kenya,Electronics,Express,40890,4,"$1,481.45",2026-01-29,2026-02-03,Delivered,2.5,Digital Wallet
+SHP-1173,United Arab Emirates,Germany,Clothing,Economy,46670,6,$546.42,2026-03-31,2026-04-13,Delivered,,Digital Wallet
+SHP-1157,United Kingdom,United States,Documents,Economy,30070,7,$349.11,2026-04-22,2026-05-08,Delivered,3.6,Bank Transfer
+SHP-1094,Brazil,Canada,Documents,Standard,11610,2,$256.14,2026-03-06,2026-03-11,Delivered,4.9,Bank Transfer
+SHP-1196,Australia,Singapore,Electronics,Standard,57830,6,"$1,196.55",2026-02-01,2026-02-09,Delivered,3.5,Bank Transfer
+SHP-1121,Singapore,United Kingdom,Clothing,Express,13400,4,$495.78,2026-03-29,2026-04-02,Delivered,3.6,Credit Card
+SHP-1011,United Arab Emirates,Singapore,Electronics,Express,34330,6,"$1,128.64",2026-05-30,2026-06-03,Delivered,,Credit Card
+SHP-1003,Germany,Kenya,Books,Economy,64170,6,$686.21,2026-06-20,,In Transit,,Bank Transfer
+SHP-1120,Kenya,United States,Clothing,Standard,3620,8,$136.18,2026-02-26,2026-03-07,Delivered,4.7,Bank Transfer
+SHP-1082,United Kingdom,Kenya,Books,Economy,38230,3,$464.19,2026-02-20,2026-03-08,Delivered,2.9,Credit Card
+SHP-1091,Kenya,Singapore,Electronics,Express,54430,4,"$1,708.57",2026-04-07,2026-04-13,Delivered,,Digital Wallet
+SHP-1113,Kenya,United States,Home Goods,Economy,12300,8,$225.51,2026-06-20,,In Transit,,Bank Transfer
+SHP-1100,United States,Kenya,Sports Equipment,Express,10160,1,$386.45,2026-04-25,2026-04-26,Delivered,3.9,Bank Transfer
+SHP-1167,Japan,Australia,Electronics,Standard,25700,5,$600.35,2026-05-23,2026-06-04,Delivered,2.5,Digital Wallet
+SHP-1066,Kenya,United Arab Emirates,Clothing,Standard,35330,8,$0.00,2026-04-19,,Cancelled,,Bank Transfer
+SHP-1054,United Arab Emirates,Germany,Books,Standard,6260,6,$197.25,2026-02-09,2026-02-18,Delivered,4.0,Credit Card
+SHP-1171,Germany,Japan,Clothing,Standard,4810,2,$146.44,2026-01-29,,Returned,,Digital Wallet
+SHP-1111,Canada,United Kingdom,Books,Economy,3270,1,$118.10,2026-03-27,2026-04-12,Delivered,3.0,Digital Wallet
+SHP-1176,Kenya,Brazil,Sports Equipment,Standard,20970,8,$462.76,2026-02-23,2026-03-01,Delivered,4.8,Bank Transfer
+SHP-1030,Japan,Canada,Books,Economy,4970,3,$131.18,2026-03-03,2026-03-20,Delivered,3.3,Bank Transfer
+SHP-1102,Japan,Brazil,Sports Equipment,Express,79160,6,"$2,789.48",2026-06-20,,In Transit,,Credit Card
+SHP-1041,Kenya,United Arab Emirates,Documents,Express,2540,7,$143.71,2026-01-24,2026-01-29,Delivered,,Credit Card
+SHP-1023,Singapore,United Arab Emirates,Electronics,Standard,45900,4,,2026-01-08,2026-01-20,Delivered,2.8,Digital Wallet
+SHP-1081,United States,Canada,Electronics,Standard,15540,2,$361.16,2026-05-30,2026-06-09,Delivered,4.6,Credit Card
+SHP-1105,United States,Singapore,Electronics,Standard,5710,5,$142.42,2026-06-15,2026-06-27,Delivered,4.6,Bank Transfer
+SHP-1037,Brazil,Japan,Electronics,Economy,37690,3,$479.39,2026-06-08,2026-06-25,Delivered,4.8,Bank Transfer
+SHP-1166,Canada,United Kingdom,Electronics,Economy,5450,1,$134.87,2026-04-17,2026-05-01,Delivered,2.7,Bank Transfer
+SHP-1156,United States,Brazil,Clothing,Standard,2300,3,$0.00,2026-05-29,,Cancelled,,Credit Card
+SHP-1011,United Arab Emirates,Singapore,Electronics,Express,34330,6,"$1,128.64",2026-05-30,2026-06-03,Delivered,,Credit Card
+SHP-1125,United Kingdom,Australia,Documents,Standard,11570,1,$269.34,2026-01-23,2026-01-27,Delivered,4.1,Credit Card
+SHP-1044,United States,Australia,Clothing,Economy,37000,3,$418.45,2026-03-04,2026-03-20,Delivered,,Digital Wallet
+SHP-1064,Canada,Kenya,Documents,Standard,66010,6,"$1,211.30",2026-01-15,2026-01-27,Delivered,3.0,Bank Transfer
+SHP-1099,Australia,Germany,Home Goods,Express,46820,6,"$1,725.74",2026-04-08,2026-04-11,Delivered,2.5,Digital Wallet
+SHP-1142,Australia,United Arab Emirates,Documents,Economy,17180,2,$314.91,2026-02-03,2026-02-15,Delivered,3.9,Bank Transfer
+SHP-1012,Brazil,Kenya,Sports Equipment,Standard,62670,6,"$1,124.05",2026-02-23,2026-03-07,Delivered,3.7,Bank Transfer
+SHP-1073,Kenya,Canada,Sports Equipment,Economy,26120,2,$356.37,2026-06-22,2026-07-05,Delivered,4.6,Bank Transfer
+SHP-1092,Kenya,Germany,Sports Equipment,Standard,28150,,$555.14,2026-05-06,2026-05-11,Delivered,4.6,Credit Card
+SHP-1179,United Kingdom,Kenya,Documents,Standard,70350,8,"$1,298.11",2026-06-20,,Returned,,Bank Transfer
+SHP-1007,Japan,Singapore,Documents,Express,34970,3,"$1,325.04",2026-06-18,2026-06-24,Delivered,4.6,Bank Transfer
+SHP-1015,Japan,Canada,Electronics,Express,55020,6,"$1,961.21",2026-02-28,2026-03-01,Delivered,4.0,Digital Wallet
+SHP-1025,Germany,Kenya,Home Goods,Standard,43630,6,$815.09,2026-05-24,2026-05-31,Delivered,4.7,Bank Transfer
+SHP-1137,Brazil,Canada,Clothing,Standard,8720,1,$205.20,2026-02-10,2026-02-17,Delivered,4.7,Bank Transfer
+SHP-1055,United Arab Emirates,Canada,Clothing,Economy,27060,3,$377.73,2026-03-30,2026-04-13,Delivered,4.4,Bank Transfer
+SHP-1070,Brazil,United Kingdom,Clothing,Express,2060,5,$167.75,2026-06-29,,In Transit,,Credit Card
+SHP-1016,United Arab Emirates,United Kingdom,Books,Express,48010,8,"$1,483.58",2026-02-20,2026-02-23,Delivered,4.6,Bank Transfer
+SHP-1029,United Kingdom,Australia,Home Goods,Standard,24670,2,$487.87,2026-05-12,2026-05-19,Delivered,4.8,Digital Wallet
+SHP-1140,Japan,Singapore,Books,Standard,36710,4,$790.17,2026-02-28,2026-03-11,Delivered,4.6,Credit Card
+SHP-1008,Brazil,United Kingdom,Books,Express,18250,4,$604.89,2026-05-05,2026-05-09,Delivered,3.3,Bank Transfer
+SHP-1195,Australia,Kenya,Home Goods,Standard,61040,5,"$1,302.47",2026-05-02,2026-05-13,Delivered,4.2,Bank Transfer
+SHP-1067,Brazil,Japan,Home Goods,Express,6410,2,$254.29,2026-01-06,2026-01-08,Delivered,3.9,Bank Transfer
+SHP-1080,Australia,Canada,Documents,Economy,26570,3,$377.65,2026-04-21,2026-05-10,Delivered,4.5,Bank Transfer
+SHP-1144,Australia,Canada,Electronics,Economy,12480,2,$193.84,2026-06-11,2026-06-26,Delivered,2.7,Digital Wallet
+SHP-1009,Australia,Germany,Electronics,Standard,,7,"$1,759.50",2026-01-01,2026-01-07,Delivered,3.7,Bank Transfer
+SHP-1087,Kenya,Canada,Home Goods,Express,7150,3,$312.07,2026-01-19,2026-01-24,Delivered,4.8,Digital Wallet
+SHP-1122,Singapore,Kenya,Electronics,Economy,51060,4,$563.55,2026-05-07,2026-05-14,Delivered,4.2,Bank Transfer
+SHP-1129,Singapore,Australia,,Standard,8410,2,$186.54,2026-01-28,2026-02-01,Delivered,3.2,Digital Wallet
+SHP-1119,United States,Canada,Sports Equipment,Economy,63370,6,$725.79,2026-06-08,2026-06-25,Delivered,4.5,Digital Wallet
+SHP-1049,Brazil,United Kingdom,Electronics,Express,1260,1,$92.07,2026-01-26,2026-01-31,Delivered,4.5,Digital Wallet
+SHP-1061,Canada,Germany,Clothing,Economy,7350,8,$0.00,2026-01-12,,Cancelled,,Credit Card
+SHP-1184,United Kingdom,Germany,Sports Equipment,Express,19500,6,$686.76,2026-06-23,,In Transit,,Bank Transfer
+SHP-1033,Germany,United Arab Emirates,Sports Equipment,Economy,24140,6,$0.00,2026-01-09,,Cancelled,,Credit Card
+SHP-1002,United Arab Emirates,Singapore,Electronics,Standard,59220,8,"$1,104.36",2026-02-18,2026-02-25,Delivered,3.0,Credit Card
+SHP-1028,Germany,Australia,Clothing,Express,21500,6,$750.41,2026-05-30,2026-06-02,Delivered,,Bank Transfer
+SHP-1153,Singapore,United Kingdom,Documents,Express,51690,4,"$1,651.26",2026-05-11,2026-05-13,Delivered,3.0,Bank Transfer
+SHP-1042,Singapore,Germany,Sports Equipment,Standard,24390,6,$485.45,2026-03-24,2026-03-31,Delivered,3.0,Digital Wallet
+SHP-1059,Kenya,United Kingdom,Clothing,Standard,35940,5,$675.42,2026-02-25,,Returned,,Digital Wallet
+SHP-1170,Japan, United Arab Emirates ,Electronics,Express,56540,6,"$2,047.99",2026-02-07,2026-02-11,Delivered,4.8,Digital Wallet
+SHP-1188,Japan,Kenya,Clothing,Express,18770,4,$725.82,2026-05-14,2026-05-15,Delivered,4.3,Bank Transfer
+SHP-1045,United States,Singapore,Electronics,Standard,81730,6,"$1,456.07",2026-01-07,2026-01-11,Delivered,3.5,Credit Card
+SHP-1055,United Arab Emirates,Canada,Clothing,Economy,27060,3,$377.73,2026-03-30,2026-04-13,Delivered,4.4,Bank Transfer
+SHP-1110,Germany,Japan,Electronics,Economy,44150,5,$534.63,2026-05-30,2026-06-15,Delivered,4.6,Credit Card
+SHP-1063,Canada,United States,Documents,Standard,49640,4,,2026-01-28,2026-02-08,Delivered,2.6,Credit Card
+SHP-1068,Japan,Canada,Clothing,Express,5820,4,$307.71,2026-04-10,,Returned,,Bank Transfer
+SHP-1050,United States,Australia,Sports Equipment,express,81490,7,$0.00,2026-05-12,,Cancelled,,Credit Card
+SHP-1164,United Arab Emirates,United States,Sports Equipment,Express,12980,1,$444.47,2026-01-27,2026-02-02,Delivered,3.0,Bank Transfer
+SHP-1032,Singapore,Japan,Documents,Economy,39610,8,$493.63,2026-04-10,2026-04-21,Delivered,3.8,Bank Transfer
+SHP-1114,Germany,United Arab Emirates,Sports Equipment,Express,13760,7,$502.13,2026-01-20,2026-01-25,Delivered,4.0,Bank Transfer
+SHP-1006,Canada,United States,Electronics,Standard,44070,4,$852.40,2026-02-08,2026-02-17,Delivered,2.6,Credit Card
+SHP-1159,Japan,Brazil,Sports Equipment,Economy,55030,7,$734.00,2026-02-14,2026-02-26,Delivered,4.8,Credit Card
+SHP-1117,Australia,United Arab Emirates,Books,Standard,19670,2,$0.00,2026-05-14,,Cancelled,,Digital Wallet
+SHP-1124,Germany,Canada,Documents,Standard,16000,3,$337.38,2026-05-13,2026-05-24,Delivered,4.7,Digital Wallet
+SHP-1035,Germany,Kenya,,Economy,7320,1,$169.58,2026-02-27,2026-03-13,Delivered,,Bank Transfer
+SHP-1104,Australia,United Arab Emirates,Clothing,Express,31710,4,"$1,220.00",2026-04-22,2026-04-27,Delivered,4.1,Digital Wallet
+SHP-1020,Singapore,Australia,Sports Equipment,Economy,15450,,$263.38,2026-03-27,2026-04-05,Delivered,3.7,Bank Transfer
+SHP-1150,United Arab Emirates,United Kingdom,Books,Standard,11570,2,$296.38,2026-05-27,2026-06-02,Delivered,2.7,Credit Card
+SHP-1024,Japan,United Kingdom,Sports Equipment,Standard,57220,6,"$1,218.98",2026-03-06,2026-03-17,Delivered,3.0,Credit Card
+SHP-1177,Japan,Germany,Home Goods,Economy,41930,3,$588.22,2026-02-01,2026-02-10,Delivered,,Digital Wallet
+SHP-1027,United Arab Emirates,Australia,Clothing,Express,11000,1,$404.56,2026-04-28,2026-05-03,Delivered,2.5,Bank Transfer
+SHP-1169,Japan,Canada,Sports Equipment,Standard,16970,4,$395.55,2026-02-18,2026-02-23,Delivered,,Digital Wallet
+SHP-1065,United Arab Emirates,Singapore,Documents,Express,66910,6,"$2,057.92",2026-05-14,2026-05-16,Delivered,3.2,Digital Wallet
+SHP-1079,United Arab Emirates,United Kingdom,Books,Economy,31910,3,$400.52,2026-02-04,2026-02-17,Delivered,3.6,Bank Transfer
+SHP-1118,Australia,Canada,Documents,Economy,5640,2,$134.96,2026-03-14,2026-04-03,Delivered,2.8,
+SHP-1098,Japan,Australia,Documents,Economy,46560,7,$641.79,2026-05-25,,Returned,,Credit Card
+SHP-1084,United Arab Emirates,United Kingdom,Documents,Express,45700,5,"$1,443.07",2026-06-13,2026-06-18,Delivered,4.0,Bank Transfer
+SHP-1165,Germany,Australia,Electronics,Economy,16790,3,$272.59,2026-03-28,2026-04-12,Delivered,4.3,Credit Card
+SHP-1095,Brazil,Germany,Books,Express,86590,8,"$2,685.42",2026-06-03,2026-06-04,Delivered,,Credit Card
+SHP-1139,United States,United Kingdom,Home Goods,Standard,21280,5,$428.80,2026-01-06,2026-01-10,Delivered,4.8,Credit Card
+SHP-1085,United Kingdom,United Arab Emirates,Clothing,Standard,40500,7,$735.15,2026-05-27,2026-06-05,Delivered,2.8,Digital Wallet
+SHP-1192,Singapore,Australia,Home Goods,Standard,3490,1,$135.77,2026-03-28,2026-04-03,Delivered,,Digital Wallet
+SHP-1058,Germany,United Kingdom,Books,Standard,27560,6,$561.81,2026-06-23,,In Transit,,Bank Transfer
+SHP-1183,Germany,Singapore,Home Goods,Standard,15980,2,$319.54,2026-06-07,2026-06-18,Delivered,5.0,Digital Wallet
+SHP-1022,Singapore,Japan,Documents,Express,9940,5,$358.27,2026-04-10,2026-04-11,Delivered,,Digital Wallet
+SHP-1134,United Kingdom,Canada,Books,Standard,19710,4,,2026-06-14,2026-06-23,Delivered,3.5,Digital Wallet
+SHP-1036,United States,Brazil,Home Goods,Standard,33010,5,$623.45,2026-04-15,2026-04-24,Delivered,4.7,Bank Transfer
+SHP-1194,Brazil,Kenya,Clothing,Economy,20270,7,$252.00,2026-01-16,2026-01-24,Delivered,,Bank Transfer
+SHP-1107,Japan,Brazil,Clothing,Standard,12590,7,$351.19,2026-02-09,2026-02-19,Delivered,,Digital Wallet
+SHP-1057,Brazil,United States,Electronics,Standard,69710,7,"$1,240.40",2026-03-19,2026-03-31,Delivered,2.9,Credit Card
+SHP-1108,United Arab Emirates,Japan,Electronics,Standard,7380,1,$180.56,2026-02-20,2026-02-28,Delivered,4.6,Credit Card
+SHP-1141,Japan,Singapore,Home Goods,Economy,69450,5,$911.62,2026-02-21,2026-03-08,Delivered,3.7,Bank Transfer
+SHP-1187,Japan,Kenya,Books,Economy,16920,3,$280.07,2026-02-18,2026-02-28,Delivered,4.3,Digital Wallet
+SHP-1133,Japan,Canada,Sports Equipment,Economy,19340,3,$331.26,2026-06-24,,In Transit,,Bank Transfer
+SHP-1096,Germany,Japan,Home Goods,Express,28570,4,$965.80,2026-02-24,2026-02-25,Delivered,3.4,Digital Wallet
+SHP-1089,Brazil,United States,Clothing,Economy,,1,$0.00,2026-05-06,,Cancelled,,Bank Transfer
+SHP-1135,Australia,Japan,Electronics,Express,18970,4,$752.22,2026-02-20,2026-02-21,Delivered,3.1,Credit Card
+SHP-1034,Canada,Germany,Electronics,Economy,9440,1,$142.62,2026-06-18,2026-07-03,Delivered,3.8,Digital Wallet
+SHP-1001,Singapore,Canada,Electronics,Standard,107620,8,"$1,918.33",2026-02-15,2026-02-20,Delivered,4.1,Credit Card
+SHP-1168,United Kingdom,Brazil,Home Goods,Express,12900,2,$430.12,2026-03-16,2026-03-18,Delivered,3.1,Bank Transfer
+SHP-1146,Japan,Brazil,Clothing,Standard,78940,6,"$1,669.53",2026-06-20,,In Transit,,Credit Card
+SHP-1161,Australia,United Kingdom,Documents,Express,8030,8,$380.48,2026-02-01,2026-02-07,Delivered,3.8,Credit Card
+SHP-1072,Canada, Brazil ,Books,Standard,47150,8,$899.04,2026-06-12,2026-06-23,Delivered,,Credit Card
+SHP-1048,United Arab Emirates,Australia,Home Goods,Economy,24060,2,$294.09,2026-02-02,2026-02-11,Delivered,3.6,Digital Wallet
+SHP-1062,Germany,United States,Clothing,Standard,75430,8,"$1,367.53",2026-01-28,2026-02-01,Delivered,4.2,Credit Card
+SHP-1160,Germany,United Arab Emirates,Sports Equipment,Express,26810,4,$870.07,2026-06-20,,Returned,,Bank Transfer
+SHP-1078,Australia,United Kingdom,Home Goods,Standard,25720,6,$596.69,2026-05-09,2026-05-17,Delivered,3.1,Credit Card
+SHP-1021,United Kingdom,United Arab Emirates,Electronics,Express,63180,6,"$1,975.09",2026-02-10,,Returned,,Digital Wallet
+SHP-1131,Canada,Kenya,Home Goods,Economy,6940,6,$144.97,2026-03-15,2026-03-26,Delivered,,Credit Card
+SHP-1174,United States,Singapore,Electronics,Express,23020,4,$762.33,2026-06-01,2026-06-03,Delivered,,Credit Card
+SHP-1145,Brazil,Japan,Documents,Standard,16950,2,$344.03,2026-02-24,2026-02-28,Delivered,2.9,Digital Wallet
+SHP-1109,Kenya,Germany,Electronics,Standard,79620,7,"$1,449.35",2026-06-25,,In Transit,,Digital Wallet
+SHP-1158,Germany,United Arab Emirates,Home Goods,Express,910,2,$128.15,2026-02-10,2026-02-16,Delivered,2.9,Bank Transfer
+SHP-1031,Brazil,Singapore,Books,Express,27880,2,$923.58,2026-03-13,2026-03-16,Delivered,4.6,Bank Transfer
+SHP-1093,Brazil,Australia,Sports Equipment,Economy,4410,8,$114.42,2026-02-07,2026-02-22,Delivered,4.9,Credit Card
+SHP-1162,United Arab Emirates,Kenya,Documents,Standard,66970,5,"$1,223.25",2026-01-07,2026-01-16,Delivered,3.2,Credit Card
+SHP-1190,Kenya,Brazil,Sports Equipment,Standard,86270,8,"$1,509.12",2026-03-31,2026-04-07,Delivered,3.0,Bank Transfer
+SHP-1038,Germany,United Kingdom,Sports Equipment,Standard,,6,$748.30,2026-04-16,2026-04-24,Delivered,3.0,Credit Card
+SHP-1017,Australia,United Arab Emirates,Home Goods,Express,16720,7,$650.64,2026-01-23,2026-01-26,Delivered,4.2,Digital Wallet
+SHP-1013,Brazil,Kenya,Books,economy,38000,7,$478.60,2026-02-21,2026-03-04,Delivered,4.5,Digital Wallet
+SHP-1193,United Kingdom,Germany,Home Goods,Standard,5560,1,$178.35,2026-05-30,2026-06-09,Delivered,,Credit Card
+SHP-1051,Brazil,Singapore,Documents,Economy,105460,8,"$1,115.53",2026-01-28,2026-02-17,Delivered,3.7,Credit Card
+SHP-1039,Australia,United Arab Emirates,Documents,Economy,81450,8,"$1,053.25",2026-02-02,2026-02-17,Delivered,2.9,Digital Wallet
+SHP-1132,Australia,United Arab Emirates,Home Goods,Express,9200,1,$400.95,2026-06-24,,In Transit,,Credit Card
+SHP-1138,Germany,Canada,Electronics,Express,15600,2,$532.33,2026-01-25,2026-01-26,Delivered,4.3,Digital Wallet
+SHP-1151,Kenya,United States,Books,Standard,61260,5,"$1,140.50",2026-01-20,2026-01-31,Delivered,3.3,Bank Transfer
+SHP-1130,Australia,United Arab Emirates,Books,Economy,51140,7,$686.46,2026-06-10,2026-06-24,Delivered,3.9,Credit Card
+SHP-1116,Japan,Germany,Books,Standard,8960,3,$275.05,2026-03-20,2026-03-28,Delivered,4.0,Bank Transfer
+SHP-1155,Kenya,Japan,Clothing,Express,7520,7,$315.32,2026-05-13,2026-05-19,Delivered,4.5,Bank Transfer
+SHP-1004,United Arab Emirates,Brazil,Sports Equipment,Standard,7720,5,$227.16,2026-05-06,2026-05-14,Delivered,3.0,Digital Wallet
+SHP-1189,Kenya,Australia,Sports Equipment,Economy,34420,5,$0.00,2026-02-08,,Cancelled,,Digital Wallet
+SHP-1154,United Arab Emirates,United States,Clothing,Economy,11570,6,$158.08,2026-06-13,2026-06-22,Delivered,4.2,Digital Wallet
+SHP-1182,Canada,Brazil,Documents,Economy,51820,4,$577.05,2026-02-05,2026-02-12,Delivered,4.8,Credit Card
+SHP-1172,Germany,Australia,Electronics,Express,11870,5,$456.06,2026-01-15,2026-01-17,Delivered,4.1,Credit Card
+SHP-1175,Canada,Singapore,Electronics,Economy,45340,4,$515.76,2026-03-26,2026-04-07,Delivered,2.7,Bank Transfer
+SHP-1191,Brazil,Singapore,Sports Equipment,Standard,22740,8,$459.09,2026-05-20,2026-05-25,Delivered,5.0,Bank Transfer
+SHP-1053,United Arab Emirates,Canada,Electronics,Express,107750,8,"$3,283.91",2026-02-25,2026-03-01,Delivered,3.1,Bank Transfer
+SHP-1083,Australia,Japan,Electronics,Economy,96910,7,"$1,164.12",2026-05-25,2026-06-08,Delivered,4.9,Bank Transfer
+SHP-1185,Germany,United Kingdom,Sports Equipment,Standard,26230,2,$486.69,2026-01-06,2026-01-12,Delivered,4.8,Digital Wallet
+SHP-1043,Germany,Brazil,Books,Standard,101560,8,"$1,801.84",2026-06-05,2026-06-16,Delivered,2.5,
+SHP-1182,Canada,Brazil,Documents,Economy,51820,4,$577.05,2026-02-05,2026-02-12,Delivered,4.8,Credit Card
+SHP-1143,Brazil,Singapore,Sports Equipment,Express,,1,$207.84,2026-06-29,,In Transit,,Credit Card
+SHP-1128,Australia,United Kingdom,Books,Express,7440,4,$314.29,2026-05-21,2026-05-26,Delivered,4.1,Bank Transfer
+SHP-1102,Japan,Brazil,Sports Equipment,Express,79160,6,"$2,789.48",2026-06-20,,In Transit,,Credit Card
+SHP-1178,Australia,Brazil,Clothing,Express,,4,$288.57,2026-05-19,2026-05-25,Delivered,4.1,Digital Wallet
+SHP-1126,United Kingdom,Australia,Books,Express,27860,2,$898.66,2026-06-19,,In Transit,,Digital Wallet
+SHP-1014,United Kingdom,Canada,Books,Standard,5120,1,$127.18,2026-02-06,2026-02-15,Delivered,2.8,Credit Card
+SHP-1163,Australia,Canada,Documents,Express,11360,1,$475.83,2026-06-11,2026-06-12,Delivered,4.9,Bank Transfer
+SHP-1088,Singapore,Brazil,Clothing,Standard,36680,3,$704.49,2026-01-24,2026-02-05,Delivered,4.6,Digital Wallet
+SHP-1152,Brazil,Australia,Clothing,Economy,14080,,$205.16,2026-04-10,2026-04-23,Delivered,4.7,Bank Transfer
+SHP-1147,Germany,United Kingdom,Clothing,Economy,17100,2,$249.95,2026-04-05,2026-04-20,Delivered,,Credit Card
+SHP-1086,Brazil,Singapore,Clothing,Express,12900,4,$454.93,2026-04-30,2026-05-02,Delivered,4.8,Bank Transfer
+SHP-1180,Australia,Canada,Home Goods,Economy,103620,8,"$1,310.44",2026-04-15,2026-04-30,Delivered,2.6,Bank Transfer
+SHP-1103,Kenya,Singapore,Sports Equipment,Express,2140,1,$131.20,2026-01-08,2026-01-14,Delivered,2.7,Digital Wallet
+SHP-1112,United States,Japan,Home Goods,express,47650,4,"$1,490.77",2026-02-02,2026-02-04,Delivered,3.2,Digital Wallet
+SHP-1101,Singapore,Australia,Documents,Express,66700,7,"$2,100.57",2026-04-26,2026-04-28,Delivered,4.8,Credit Card
+SHP-1056,Brazil,Singapore,Clothing,Standard,53250,4,$982.08,2026-01-19,2026-01-23,Delivered,4.0,Credit Card
+SHP-1149,Singapore,United Arab Emirates,Documents,Standard,18960,3,$428.73,2026-03-01,2026-03-11,Delivered,4.9,Credit Card
